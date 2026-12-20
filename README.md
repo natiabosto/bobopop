@@ -2,10 +2,6 @@
 
 A plain static website: `index.html`, `styles.css` and the pictures in `img/`. No build step, no framework.
 
-## Before you publish
-Open `index.html` and replace:
-- `hello@example.com` with your email (2 places)
-
 ## Put it on Vercel
 **Option A, drag and drop:** zip this folder, open vercel.com, then Add New -> Project -> deploy it (or use `vercel` CLI below).
 

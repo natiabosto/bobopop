@@ -105,15 +105,3 @@ footer p { margin: 4px 0; }
   .steps, .grid { grid-template-columns: 1fr; }
 }
 
-/* temporary running notice bar */
-.notice { background: var(--coral); color: #fff; overflow: hidden; white-space: nowrap; font-weight: 700; font-size: 16px; position: sticky; top: 0; z-index: 10; }
-.notice-track { display: inline-flex; animation: notice-run 50s linear infinite; padding: 11px 0; }
-.notice-track span { padding-right: 80px; }
-.notice a { color: #fff; text-decoration: underline; }
-.notice:hover .notice-track { animation-play-state: paused; }
-@keyframes notice-run { from { transform: translateX(0); } to { transform: translateX(-50%); } }
-@media (prefers-reduced-motion: reduce) {
-  .notice-track { animation: none; white-space: normal; padding: 11px 20px; }
-  .notice-track span + span { display: none; }
-}
-.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
